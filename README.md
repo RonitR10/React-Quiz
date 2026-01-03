@@ -1,3 +1,144 @@
+## ⚛️ React Quiz
+
+A simple and interactive React Quiz application designed for last-minute preparation and quick concept revision.
+Ideal for exams, interviews, and rapid self-assessment.
+
+## 🎯 Purpose
+
+This project helps users:
+
+Revise important concepts quickly
+
+Learn by practicing instead of reading
+
+Prepare efficiently under time constraints
+
+## 🚀 Features
+
+Multiple-choice questions
+
+Instant answer feedback
+
+Score calculation
+
+Quiz restart option
+
+Clean and minimal UI
+
+Responsive design
+
+## 🛠️ Tech Stack
+
+React.js
+
+JavaScript (ES6+)
+
+HTML5
+
+CSS / Tailwind CSS
+
+## 📂 Project Structure
+```bash
+react-quiz/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── public/
+├── package.json
+└── README.md
+```
+
+## 🧠 Use Cases
+
+Last-minute interview preparation
+
+Exam revision
+
+Practicing React fundamentals
+
+Quick knowledge checks
+
+## ▶️ Getting Started
+### Clone the repository
+``` bash
+git clone https://github.com/your-username/react-quiz.git
+```
+## Install dependencies
+``` nginx
+npm install
+```
+## Run the project
+``` arduino
+npm run dev
+```
+
+## 📌 Future Improvements
+
+-Timed quizzes
+
+-Category-based questions
+
+--Difficulty levels
+
+--Progress tracking
+
+## 👨‍💻 Author
+
+### Ronit
+Full Stack Developer (MERN)
+
+## ⭐ Support
+
+If this project helped you, consider giving it a star ⭐
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
